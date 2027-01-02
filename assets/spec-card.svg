@@ -31,7 +31,7 @@
       font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,'Liberation Mono',monospace" font-size="12" fill="#8E8E93">cargo check -- kharataditya</text>
     <!-- timestamp right -->
     <text x="864" y="23" text-anchor="end"
-      font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,'Liberation Mono',monospace" font-size="11" fill="#636366">2027-01-01</text>
+      font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,'Liberation Mono',monospace" font-size="11" fill="#636366">2027-01-02</text>
 
     <!-- ── COMPILING LINE ── -->
     <text x="16" y="62" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,'Liberation Mono',monospace" font-size="12.5" fill="#6BCB77" font-weight="700">   Compiling</text>
@@ -94,7 +94,7 @@
 
     <text x="16" y="360" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,'Liberation Mono',monospace" font-size="12" fill="#555558">   =</text>
     <text x="36" y="360" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,'Liberation Mono',monospace" font-size="12" fill="#6BCB77" font-weight="700">note:</text>
-    <text x="78" y="360" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,'Liberation Mono',monospace" font-size="12" fill="#8E8E93">15 public crates · 1 stars · 1 followers · last push Dec 2026</text>
+    <text x="78" y="360" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,'Liberation Mono',monospace" font-size="12" fill="#8E8E93">14 public crates · 1 stars · 1 followers · last push Jan 2027</text>
 
     <!-- ── LANG BAR ── -->
     <rect x="56" y="378" width="258" height="6" fill="#FF9F0A"/>
